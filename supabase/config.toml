@@ -1,0 +1,64 @@
+project_id = "rwxryvjqxwclsdrzndnc"
+
+# Configuration for Supabase local development
+# Refer to: https://supabase.com/docs/reference/cli/config
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["https://localhost:3000"]
+jwt_expiry = 3600
+enable_signup = true
+enable_anonymous_sign_ins = false
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 15
+
+[functions.pulppo-debug]
+verify_jwt = false
+
+[functions.pulppo-health-check] 
+verify_jwt = false
+
+[functions.pulppo-import]
+verify_jwt = false
+
+[functions.pulppo-import-v2]
+verify_jwt = false
+
+[functions.pulppo-merge]
+verify_jwt = false
+
+[functions.tasks-api]
+verify_jwt = false
+
+[functions.agency-auth]
+verify_jwt = false
+
+[functions.sync-lock]
+verify_jwt = false
+
+[functions.sync-scheduler]
+verify_jwt = false
+
+[functions.system-reset]
+verify_jwt = false
+
+[functions.auto-sync-trigger]
+verify_jwt = false
+
+[functions.apply-migration]
+verify_jwt = false
+
+[storage]
+enabled = true
+image_transformation = { enabled = true }
